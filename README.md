@@ -3,9 +3,21 @@
 
 ## Project Overview
 
-This project was created for my IT 293 quarter project at Bellevue College. The purpose is to demonstrate how Infrastructure as Code (IaC) can be used to create and manage infrastructure using Terraform.
+This project demonstrates Infrastructure as Code (IaC) using Terraform and Docker to provision, configure, and manage containerized infrastructure.
 
-I used Terraform with the Docker provider to deploy an Nginx web server container and configure a Docker network. The project runs in GitHub Codespaces, allowing me to practice Terraform without using AWS or Microsoft Azure.
+Using the Terraform Docker provider, I deployed an Nginx web server connected to a custom Docker network within GitHub Codespaces. The implementation includes configurable infrastructure, deployment verification, infrastructure modifications, and automated resource cleanup.
+
+The project demonstrates practical experience with Terraform workflows, Docker networking, infrastructure lifecycle management, troubleshooting, and technical documentation.
+
+## Key Accomplishments
+
+- Provisioned an Nginx container and custom Docker network using Terraform.
+- Configured reusable variables and outputs for infrastructure management.
+- Validated infrastructure using Terraform CLI commands and Docker inspection.
+- Verified HTTP 200 responses and successful Nginx deployment.
+- Modified the external web server port from 8080 to 8081 using Terraform.
+- Destroyed managed resources and verified successful cleanup.
+- Documented deployment and testing with 23 evidence screenshots.
 
 ## Project Objectives
 
